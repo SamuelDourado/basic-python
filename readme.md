@@ -1,4 +1,4 @@
-Here’s your full **HackerRank-style test** with all 10 questions, followed by a **Solutions** section at the end.
+**HackerRank-style test** with all 10 questions, followed by a **Solutions** section at the end.
 temas:
 - Operadores aritméticos básicos
 - Loop `for` em lista
@@ -626,7 +626,3 @@ for _ in range(n):
 
     print(f"{a} % {b} = {remainder}, {a} ** {b} = {power}")
 ```
-
----
-
-If you want, I can now convert this into a **.md file structure** (with sections, page breaks, etc.) or create a **“solutions-only”** version to hand out later.
